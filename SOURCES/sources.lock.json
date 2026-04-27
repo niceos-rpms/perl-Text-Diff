@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Text-Diff-1.45.tar.gz",
+      "gost12": "0ae6b624f4d2f15eaf98ff524880f976a1e3159f3b8b196f7b5af7b091efd68e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Text-Diff-1.45.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/N/NE/NEILB/Text-Diff-1.45.tar.gz",
+      "sha256": "e8baa07b1b3f53e00af3636898bbf73aec9a0ff38f94536ede1dbe96ef086f04",
+      "size": 29599,
+      "token": "https://cpan.metacpan.org/authors/id/N/NE/NEILB/Text-Diff-1.45.tar.gz",
+      "wanted": "Text-Diff-1.45.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Text-Diff",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.45-1",
+    "name": "perl-Text-Diff",
+    "release": "1",
+    "version": "1.45"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Text-Diff.spec",
+    "gost12": "f7e378de57fa2ff890d10fbd072a0639e91524782c556166f91bfb82c97e25b5",
+    "preprocessed_sha256": "166c1422d03328e85b96c5b56364d53186b49933a8091f67179431b50356005b",
+    "sha256": "e31458aad9cd1b71226cee7bfb04656bef8f2a50ff3f45241850b82cbbce21f7"
+  }
+}

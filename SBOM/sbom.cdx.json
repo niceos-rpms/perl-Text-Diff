@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Text-Diff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND (GPL-2.0-or-later OR Artistic-1.0-Perl) AND MIT"
+          }
+        }
+      ],
+      "name": "perl-Text-Diff",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Text-Diff"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.45-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e31458aad9cd1b71226cee7bfb04656bef8f2a50ff3f45241850b82cbbce21f7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c275f8a8795ae039cc4ff7e2ee05d5c6aa44d94cc9367b2b5048f655d6b798c2"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Text-Diff@1.45-1",
+      "type": "library",
+      "version": "1.45-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e8baa07b1b3f53e00af3636898bbf73aec9a0ff38f94536ede1dbe96ef086f04"
+        }
+      ],
+      "name": "Text-Diff-1.45.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/N/NE/NEILB/Text-Diff-1.45.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Text-Diff-1.45.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Text-Diff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND (GPL-2.0-or-later OR Artistic-1.0-Perl) AND MIT"
+          }
+        }
+      ],
+      "name": "perl-Text-Diff",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Text-Diff"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.45-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e31458aad9cd1b71226cee7bfb04656bef8f2a50ff3f45241850b82cbbce21f7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c275f8a8795ae039cc4ff7e2ee05d5c6aa44d94cc9367b2b5048f655d6b798c2"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Text-Diff@1.45-1",
+      "type": "library",
+      "version": "1.45-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
